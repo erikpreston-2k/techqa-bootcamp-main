@@ -22,6 +22,10 @@ No real money, cards or orders are involved.
 ** sync to what is on GitHub ** *always do this before branching
 - git pull
 
+** dealing with merge and merge conflicts **
+- git merge main
+
+
 ## Getting started
 
 - [ ] **Install the [.NET 10 SDK](https://dotnet.microsoft.com/download)** (10.0.100 or newer). Check with `dotnet --version`.
