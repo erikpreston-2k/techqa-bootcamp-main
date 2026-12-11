@@ -6,6 +6,22 @@ service layers contain business rules written to be unit tested, mocked and muta
 
 No real money, cards or orders are involved.
 
+** Make change workflow **
+git add 
+git status
+git commit -m "a message"
+git status
+git push -u origin main  OR just: git push
+
+
+** make branch - make change - merge back **
+git branch {branch_name}
+
+** switch branches **
+git checkout {branch_name}
+
+
+
 ## Getting started
 
 - [ ] **Install the [.NET 10 SDK](https://dotnet.microsoft.com/download)** (10.0.100 or newer). Check with `dotnet --version`.
