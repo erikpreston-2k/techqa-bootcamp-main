@@ -22,7 +22,7 @@ public class Exercises03
          * TODO: add an assertion that verifies that calling Assess with this input
          * throws an ArgumentOutOfRangeException.
          */
-        Assert.Throws<ArgumentOutOfRangeException>(() =>
+        _ = Assert.Throws<ArgumentOutOfRangeException>(() =>
         {
             fraudScorer.Assess(input);
         }
