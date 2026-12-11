@@ -20,6 +20,10 @@ jobs:
       - name: Restore dependencies
         run: dotnet restore PixelVault.slnx
 
+      - name: Install dependencies
+        working-directory: tests/PixelVault.E2ETests
+        run: npm ci
+        
       - name: Build
         run: dotnet build PixelVault.slnx --no-restore --configuration Release
 
