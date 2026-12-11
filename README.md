@@ -20,7 +20,8 @@ git branch {branch_name}
 ** switch branches **
 git checkout {branch_name}
 
-
+** sync to what is on GitHub ** *always do this before branching
+git pull
 
 ## Getting started
 
