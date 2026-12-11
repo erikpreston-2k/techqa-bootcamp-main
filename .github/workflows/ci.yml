@@ -23,5 +23,5 @@ jobs:
       - name: Build
         run: dotnet build PixelVault.slnx --no-restore --configuration Release
 
-      - name: Run unit tests (answers)
+      - name: Run unit tests (Exercises)
         run: dotnet test tests/PixelVault.UnitTests --filter "FullyQualifiedName~PixelVault.UnitTests.Exercises." --no-build --configuration Release
