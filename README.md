@@ -22,6 +22,7 @@ No real money, cards or orders are involved.
 ** sync to what is on GitHub ** *always do this before branching
 - git pull
 
+- git checkout -b chore/rest-assured-to-520
 ## Getting started
 
 - [ ] **Install the [.NET 10 SDK](https://dotnet.microsoft.com/download)** (10.0.100 or newer). Check with `dotnet --version`.
