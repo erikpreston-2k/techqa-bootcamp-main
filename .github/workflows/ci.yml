@@ -28,3 +28,7 @@ jobs:
         
       - name: Run Integration tests (Exercises)
         run: dotnet test tests/PixelVault.IntegrationTests --filter "FullyQualifiedName~PixelVault.IntegrationTests.Exercises." --no-build --configuration Release
+
+      - name: Run end-to-end tests (Exercises)
+        working-directory: tests/PixelVault.E2ETests
+        run: npx playwright test tests/Exercises
