@@ -7,21 +7,21 @@ service layers contain business rules written to be unit tested, mocked and muta
 No real money, cards or orders are involved.
 
 ** Make change workflow **
-git add 
-git status
-git commit -m "a message"
-git status
-git push -u origin main  OR just: git push
+]git add 
+]git status
+]git commit -m "a message"
+]git status
+]git push -u origin main  OR just: git push
 
 
 ** make branch - make change - merge back **
-git branch {branch_name}
+]git branch {branch_name}
 
 ** switch branches **
-git checkout {branch_name}
+]git checkout {branch_name}
 
 ** sync to what is on GitHub ** *always do this before branching
-git pull
+]git pull
 
 ## Getting started
 
