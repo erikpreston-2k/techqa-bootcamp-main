@@ -22,6 +22,10 @@ No real money, cards or orders are involved.
 ** sync to what is on GitHub ** *always do this before branching
 - git pull
 
+** dealing with merge and merge conflicts **
+- git merge main
+
+
 - git checkout -b chore/rest-assured-to-520
 ## Getting started
 
