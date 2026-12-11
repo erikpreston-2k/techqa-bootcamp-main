@@ -25,5 +25,5 @@ jobs:
 
       - name: Run unit tests (Exercises)
         run:
-          - dotnet test tests/PixelVault.UnitTests --filter "FullyQualifiedName~PixelVault.UnitTests.Exercises." --no-build --configuration Release
+            dotnet test tests/PixelVault.UnitTests --filter "FullyQualifiedName~PixelVault.UnitTests.Exercises." --no-build --configuration Release
             dotnet test tests/PixelVault.UnitTests --filter "FullyQualifiedName~PixelVault.IntegrationTests.Exercises." --no-build --configuration Release
